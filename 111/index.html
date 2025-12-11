@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Mastery Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <div class="background-overlay"></div>
+
+    <main class="quiz-container">
+        <header class="quiz-header">
+            <h1>Python <span class="highlight">Mastery</span></h1>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="stats">
+                <span id="question-count">Question 1/60</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+        </header>
+
+        <div id="quiz-content" class="glass-panel">
+            <div id="question-area">
+                <h2 id="question-text">Loading question...</h2>
+                <pre id="code-snippet-container" class="hidden"><code id="code-snippet"></code></pre>
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+
+            <div id="feedback-area" class="hidden">
+                <p id="feedback-text"></p>
+                <button id="next-btn" class="primary-btn">Next Question</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="glass-panel hidden">
+            <h2>Quiz Completed!</h2>
+            <div class="final-score-circle">
+                <span id="final-score">0</span>
+                <span class="total">/ 0</span>
+            </div>
+            <p id="result-message">Great effort!</p>
+            <button id="restart-btn" class="primary-btn">Restart Quiz</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
